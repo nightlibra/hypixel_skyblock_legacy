@@ -1,11 +1,42 @@
 ----
-# ---- v2.2.1 ----
+# ---- v2.3.0 ----
 # Contributors
 - nightlibra - 1 texture
 
 If you would like to contribute art for new SkyBlock items, translate **SkyBlock Legacy** into your language, or suggest **Reimagined** changes, you can join my project Discord [HERE](https://discord.gg/M7HqWKxDxS)!
 
 # Changelog
+
+## [SkyBlock Version 0.28]()
+- Added Legacy SkyBlock Textures
+  - Bait Ring [Player Head Art] (Accessory)
+  - Spiked Atrocity [Player Head Art] (Accessory)
+  - Ethologist Talisman [Player Head Art] (Accessory)
+  - Ethologist Ring [Player Head Art] (Accessory)
+  - Wolf Talisman [Player Head Art] (Accessory)
+  - Wolf Ring [Player Head Art] (Accessory)
+  - Haste Ring [Player Head Art] (Accessory)
+  - Haste Artifact [Player Head Art] (Accessory)
+  - Emerald Ring [Player Head Art] (Accessory)
+  - Emerald Artifact [Player Head Art] (Accessory)
+  - Experience Artifact [Player Head Art] (Accessory)
+  - Clump of Cod [Cooked Cod] (Miscellaneous)
+  - Wilted Rose [Poppy] (Miscellaneous)
+  - Hydra Heart [Heart of the Sea] (Miscellaneous)
+  - Golden Hopper [Hopper] (Miscellaneous)
+  - Enchanted Golden Hopper [Hopper] (Miscellaneous)
+- Added Minecraft Textures
+  - Pocket Lightning Rod [Lightning Rod] (Accessory)
+  - Exposed Pocket Lightning Rod [Exposed Lightning Rod] (Accessory)
+  - Weathered Pocket Lightning Rod [Weathered Lightning Rod] (Accessory)
+  - Oxidized Pocket Lightning Rod [Oxidized Lightning Rod] (Accessory)
+  - Endless Bushel [Azalea] (Pet Item)
+  - Golemheart Ripper [Copper Pickaxe] (Pickaxe)
+  - Golemheart Extractor [Golden Pickaxe] (Pickaxe)
+  - Bowl of Fresh Air [Bowl] (Miscellaneous)
+  - Trade Token [Emerald] (Miscellaneous)
+  - Lazulian Brain [Lapis Lazuli] (Miscellaneous)
+  - Liquid Tuning [Potion] (Miscellaneous)
 
 ## [SkyBlock Version 0.27.3](https://hypixel.net/threads/6171140/)
 - Added New Textures
