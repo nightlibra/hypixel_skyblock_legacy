@@ -7,7 +7,7 @@ If you would like to contribute art for new SkyBlock items, translate **SkyBlock
 
 # Changelog
 
-## [SkyBlock Version 0.28]()
+## [SkyBlock Version 0.28](https://hypixel.net/threads/6179435/)
 - Added Legacy SkyBlock Textures
   - Bait Ring [Player Head Art] (Accessory)
   - Spiked Atrocity [Player Head Art] (Accessory)
@@ -20,17 +20,16 @@ If you would like to contribute art for new SkyBlock items, translate **SkyBlock
   - Emerald Ring [Player Head Art] (Accessory)
   - Emerald Artifact [Player Head Art] (Accessory)
   - Experience Artifact [Player Head Art] (Accessory)
-  - Clump of Cod [Cooked Cod] (Miscellaneous)
-  - Wilted Rose [Poppy] (Miscellaneous)
   - Hydra Heart [Heart of the Sea] (Miscellaneous)
   - Golden Hopper [Hopper] (Miscellaneous)
   - Enchanted Golden Hopper [Hopper] (Miscellaneous)
+  - Anomaly Detector [Recovery Compass] (Miscellaneous)
 - Added Minecraft Textures
   - Pocket Lightning Rod [Lightning Rod] (Accessory)
   - Exposed Pocket Lightning Rod [Exposed Lightning Rod] (Accessory)
   - Weathered Pocket Lightning Rod [Weathered Lightning Rod] (Accessory)
   - Oxidized Pocket Lightning Rod [Oxidized Lightning Rod] (Accessory)
-  - Endless Bushel [Azalea] (Pet Item)
+  - Endless Bushel [Flowering Azalea] (Pet Item)
   - Golemheart Ripper [Copper Pickaxe] (Pickaxe)
   - Golemheart Extractor [Golden Pickaxe] (Pickaxe)
   - Bowl of Fresh Air [Bowl] (Miscellaneous)
